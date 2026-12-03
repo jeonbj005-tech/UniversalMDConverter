@@ -1,0 +1,10 @@
+__pycache__/
+.pytest_cache/
+Output/
+debug-recovery.umdc
+*.umdc
+*.log
+*.tmp
+build/
+dist/
+.venv/
