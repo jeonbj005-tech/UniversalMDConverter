@@ -1,0 +1,2 @@
+# Optional: enables conversion of CF_DIB and CF_DIBV5 clipboard payloads to PNG.
+Pillow>=10.0
